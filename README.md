@@ -1,25 +1,60 @@
-# TETRA Coverage Analysis – Seville Metro Line 3
+# TETRA Coverage & Interference Analysis — Seville Metro Line 3
 
-This project presents a radio coverage and interference analysis of a TETRA communication network using HTZ Communications by ATDI. The study focuses on the southern section of Seville Metro Line 3 to ensure reliable communication for emergency and operational services.
+Radio coverage and interference analysis of a **TETRA** (Terrestrial Trunked
+Radio) network for the southern section of **Line 3 of the Seville Metro**,
+from *Ciudad de la Justicia* to *Hospital de Valme*. The goal is reliable
+communication for emergency and operational services along the line.
 
-## 📄 Project File
-The full report is available in this repository as a PDF file:
-- `TrabajoCCMM_VILLAR_RASERO.pdf`
+Carried out with **HTZ Communications** by ATDI, a professional radio planning
+and spectrum management tool.
 
-## 🧰 Tools Used
-- HTZ Communications by ATDI
-- GIS data and radio planning tools
+> **Author:** Jaime Villar Rasero · Telecommunications Engineering · April 2024
 
-## 📍 Area of Study
-Southern section of Line 3 – Seville Metro:
-Ciudad de la Justicia to Hospital de Valme.
+## Overview
 
-## 📊 Key Topics
-- Base station configuration
-- Signal propagation
-- Coverage optimization
-- Interference analysis (C/I maps)
+TETRA is the standard digital trunked radio system for public safety and
+transport operators in Europe. This study designs and evaluates the radio
+network that would cover the southern stretch of Metro Line 3, ensuring that
+trains, stations and tunnels stay within reliable signal range while keeping
+interference between base stations under control.
 
-## 👤 Author
-Jaime Villar Rasero  
-April 2024  
+## Scope
+
+- **Network:** TETRA (380–400 MHz band, typical of emergency services)
+- **Area:** southern section of Seville Metro Line 3 (Ciudad de la Justicia → Hospital de Valme)
+- **Tool:** HTZ Communications (ATDI) with GIS terrain and clutter data
+
+## Methodology
+
+1. **Base station planning** — placement and configuration of transmitters along the line
+2. **Propagation modelling** — signal coverage prediction over terrain and urban clutter
+3. **Coverage optimisation** — adjusting power, antennas and sites to meet service thresholds
+4. **Interference analysis** — carrier-to-interference (C/I) maps to detect and reduce overlap
+
+## Key topics
+
+- Base station configuration and site selection
+- Signal propagation and received-power prediction
+- Coverage optimisation against a minimum service level
+- Interference analysis with C/I maps
+
+## Report
+
+The full report (figures, coverage maps and conclusions) is the deliverable of
+this project:
+
+- 📄 `TrabajoCCMM_VILLAR_RASERO.pdf` *(to be added)*
+
+<!--
+  TODO: add the original PDF report and a few coverage/C-I map screenshots here,
+  e.g.:
+
+  ## Results
+  ![Coverage map](docs/coverage-map.png)
+  ![C/I interference map](docs/ci-map.png)
+-->
+
+## Tools
+
+- **HTZ Communications** (ATDI) — radio planning and interference analysis
+- GIS terrain, clutter and cartography data
